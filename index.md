@@ -8,3 +8,4 @@ Privacy policies and remote configuration for megasoft1978 apps.
 - [Deducto — privacy policy](deducto/privacy.html)
 - [Synocross — privacy policy](synocross/privacy.html)
 - [Unbolt — privacy policy](unbolt/privacy.html)
+- [Chunkdoku — privacy policy](chunkdoku/privacy.html)
